@@ -22,13 +22,13 @@ mkdir terraform && cd terraform
 
 ```HCL
 provider "aws" {
-  access_key = "ACCESS_KEY_HERE"
-  secret_key = "SECRET_KEY_HERE"
-  region     = "us-east-1"
+  #access_key = "ACCESS_KEY_HERE"
+  #secret_key = "SECRET_KEY_HERE"
+  region     = "ap-northeast-1"
 }
 
 resource "aws_instance" "example" {
-  ami           = "ami-2757f631"
+  ami           = "ami-0ff21806645c5e492"
   instance_type = "t2.micro"
 }
 ```
