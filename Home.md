@@ -48,7 +48,7 @@ terraform apply
 
 7) From your terminal/command prompt/ shell , destroy the resources
 ```console
-terraform destroy
+terraform destroy --auto-approve
 ```
 
 Reference:
