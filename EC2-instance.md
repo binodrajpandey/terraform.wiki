@@ -43,3 +43,4 @@ You can inspect the current state using
 ```console
 terraform destroy --auto-approve
 ```
+8) If you want to update the resource, edit the terraform file and hit **terraform apply** command.
