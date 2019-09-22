@@ -7,10 +7,20 @@ You can compare **Terraform** to **Cloudformation**
 
 ### Steps to provision an EC2 instance. 
 
-1) Install terraform
+1) Install terraform on mac
 
-   `brew install terraform`
-
+ ```console
+brew install terraform
+```
+2) verify it.
+```console
+terraform version
+```
+The output should look like:
+```
+Terraform v0.12.9
++ provider.aws v2.28.1
+```
 2) make a  new directory(can be named anything) and go inside the directory
 ```console
 mkdir terraform && cd terraform
@@ -50,6 +60,3 @@ terraform apply
 ```console
 terraform destroy --auto-approve
 ```
-
-Reference:
-https://www.terraform.io/docs/providers/aws/index.html
